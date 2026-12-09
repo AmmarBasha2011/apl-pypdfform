@@ -1,20 +1,20 @@
 {
-  "name": "pypdfform",
-  "package": "PyPDFForm",
-  "version": "1.0.0",
-  "title": "مكتبة pypdfform — مكتبة PyPDFForm للغة APL للغة APL",
-  "description": "مكتبة PyPDFForm للغة APL. كلمات عربية للغة APL تلف حزمة PyPDFForm.",
-  "entry": "pypdfform_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyPDFForm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypdfform"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypdfform"
+ "name": "pypdfform",
+ "package": "PyPDFForm",
+ "version": "1.0.0",
+ "title": "مكتبة pypdfform للغة APL",
+ "description": "مكتبة PyPDFForm للغة APL. كلمات عربية للغة APL تلف حزمة PyPDFForm.",
+ "entry": "pypdfform_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyPDFForm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypdfform"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypdfform"
 }
