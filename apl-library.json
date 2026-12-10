@@ -3,7 +3,7 @@
  "package": "PyPDFForm",
  "version": "1.0.0",
  "title": "مكتبة pypdfform للغة APL",
- "description": "مكتبة PyPDFForm للغة APL. كلمات عربية للغة APL تلف حزمة PyPDFForm.",
+ "description": "تعبئة نماذج PDF وإنشاؤها بأسماء عربية: الحقول والتحقق.",
  "entry": "pypdfform_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
